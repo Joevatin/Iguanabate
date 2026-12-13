@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iguanabate | South Florida Iguana Solutions</title>
+  <meta name="description" content="Iguanabate surveys, removes, and excludes green iguanas for homes, docks, and commercial properties across South Florida.">
+  <link rel="canonical" href="https://iguanabate.pro/">
+  <meta property="og:title" content="Iguanabate | South Florida Iguana Solutions">
+  <meta property="og:description" content="Survey, removal, and exclusion for green iguanas on South Florida properties.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iguanabate.pro/">
+  <meta name="theme-color" content="#102417">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    document.documentElement.classList.toggle(
+      "reduce",
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
+  </script>
+</head>
+<body class="intro-lock">
+  <div class="splash" id="splash">
+    <div class="splash-bg"></div>
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="herd" id="herd"></div>
+    <div class="splash-glow"></div>
+    <div class="enter-copy">
+      <div class="reticle" aria-hidden="true"><i></i></div>
+      <button class="enter-btn" id="enter" type="button">Click to enter</button>
+    </div>
+    <div class="reveal-logo" id="reveal" aria-hidden="true">
+      <svg class="logo-mark" viewBox="0 0 80 36" aria-hidden="true">
+        <path fill="#3f9a45" d="M3 23c7-5 14-5 20-2 0-5 5-8 10-7 3 1 5 3 6 5 5-3 12-1 16 4 2 3 5 4 7 3-1 3-4 5-7 5-2 4-8 7-14 5-8 3-18 2-26-1-6-2-10-6-12-12z"/>
+        <path fill="#174e28" d="M22 16l2.4-7 2.3 7 3.2-8 2.5 8 3.4-8 2.4 8 3-6 2.2 6H22z"/>
+        <ellipse cx="38" cy="24" rx="12" ry="4.2" fill="#e7f3c2"/>
+        <path fill="#e36d32" d="M50 23c3 6 5 9 1 10-2-4-4-8-1-10z"/>
+        <circle cx="61" cy="18.5" r="1.5" fill="#f6f8ee"/>
+        <circle cx="61.6" cy="18.5" r=".7" fill="#102010"/>
+      </svg>
+      <p class="logo-word">
+        <span style="--d:0">I</span><span style="--d:1">g</span><span style="--d:2">u</span><span style="--d:3">a</span><span style="--d:4">n</span><span style="--d:5">a</span><span style="--d:6">b</span><span style="--d:7">a</span><span style="--d:8">t</span><span style="--d:9">e</span>
+      </p>
+      <div class="logo-rule"></div>
+      <p class="logo-sub">Iguana solutions</p>
+    </div>
+  </div>
+
+  <div class="page" id="top">
+    <div class="site-head">
+      <div class="topbar">
+        <div class="wrap" style="display:flex;justify-content:space-between;gap:16px;width:min(1120px, calc(100% - 40px));">
+          <p class="topbar-note"><span class="wide">Serving coastal South Florida</span><span class="short">South Florida</span></p>
+          <a href="mailto:hello@iguanabate.pro">hello@iguanabate.pro</a>
+        </div>
+      </div>
+      <header class="header">
+        <div class="wrap header-row">
+          <a class="brand" href="#top">
+            <svg class="brand-mark" viewBox="0 0 80 36" aria-hidden="true">
+              <path fill="#3f9a45" d="M3 23c7-5 14-5 20-2 0-5 5-8 10-7 3 1 5 3 6 5 5-3 12-1 16 4 2 3 5 4 7 3-1 3-4 5-7 5-2 4-8 7-14 5-8 3-18 2-26-1-6-2-10-6-12-12z"/>
+              <path fill="#174e28" d="M22 16l2.4-7 2.3 7 3.2-8 2.5 8 3.4-8 2.4 8 3-6 2.2 6H22z"/>
+              <ellipse cx="38" cy="24" rx="12" ry="4.2" fill="#e7f3c2"/>
+              <path fill="#e36d32" d="M50 23c3 6 5 9 1 10-2-4-4-8-1-10z"/>
+              <circle cx="61" cy="18.5" r="1.5" fill="#14261c"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Iguanabate</span>
+              <span class="brand-tag">Iguana solutions</span>
+            </span>
+          </a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+            <span class="sr-only">Menu</span>
+            <span></span><span></span><span></span>
+          </button>
+          <nav class="nav" id="nav">
+            <a href="#solutions">Solutions</a>
+            <a href="#protection">Protection</a>
+            <a href="#process">Process</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQ</a>
+            <a class="btn btn-forest btn-sm" href="#estimate">Free estimate</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="hero-art" data-iguana></div>
+        <div class="wrap hero-layout">
+          <div>
+            <p class="eyebrow">South Florida iguana solutions</p>
+            <h1>Get iguanas off the property, and keep them off.</h1>
+            <p class="lede">Iguanabate surveys homes, docks, and commercial grounds, removes the green iguanas already there, and installs exclusion so burrows, seawalls, and roofs are harder to reoccupy.</p>
+            <div class="hero-actions">
+              <a class="btn btn-lime" href="#solutions">See solutions</a>
+              <a class="btn btn-line" href="#estimate">Request a visit</a>
+            </div>
+          </div>
+          <form class="estimate" id="visit-form" action="mailto:hello@iguanabate.pro" method="post" enctype="text/plain">
+            <h2>Request a visit</h2>
+            <p class="form-intro">Tell us about the property. We’ll follow up with a time to walk the site.</p>
+            <div class="hp" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="field"><span>Name</span><input name="name" autocomplete="name" required></label>
+            <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" required></label>
+            <label class="field"><span>City</span><input name="city" autocomplete="address-level2" required></label>
+            <label class="field">
+              <span>What should we look at?</span>
+              <select name="focus" required>
+                <option value="">Choose one</option>
+                <option>Whole property</option>
+                <option>Seawall or canal bank</option>
+                <option>Dock</option>
+                <option>Roof and trees</option>
+                <option>HOA or commercial grounds</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+            <label class="field"><span>What’s going on?</span><textarea name="details" rows="3" placeholder="Burrows, droppings, stripped plants, dock traffic…"></textarea></label>
+            <button class="btn btn-forest btn-block" type="submit">Send request</button>
+            <p class="form-note" role="status">This opens your email app. Nothing is stored on a server.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="solutions">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Solutions</p>
+            <h2>From the first walkthrough to a property that stays quiet.</h2>
+            <p class="lede">One crew for the whole problem: find where iguanas are nesting and traveling, remove the animals on site, and close the routes that let the next ones in.</p>
+          </div>
+          <ol class="service-list">
+            <li>
+              <span class="num">01</span>
+              <div>
+                <h3>Site survey</h3>
+                <p>We walk seawalls, canal banks, docks, roofs, and planted edges, and mark burrows, basking spots, and climb paths.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">02</span>
+              <div>
+                <h3>Removal</h3>
+                <p>Trapping and hands-on capture for iguanas that already treat the property as home. Captured animals are not released somewhere else in Florida.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">03</span>
+              <div>
+                <h3>Exclusion</h3>
+                <p>Tree guards, barrier runs, burrow closure, seawall guards, and dock wraps fitted to the site, not a generic kit.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">04</span>
+              <div>
+                <h3>Habitat edits</h3>
+                <p>Trim the cover, reduce the easy food, and close climb routes into attics and onto roofs.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-sand" id="protection">
+        <div class="wrap">
+          <p class="eyebrow">Protection</p>
+          <h2>Hardware and landscape work that holds after we leave.</h2>
+          <div class="cards">
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M24 8v32M14 16c6 4 14 4 20 0M14 32c6-4 14-4 20 0" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+              <h3>Tree guards</h3>
+              <p>Smooth wraps on trunks so iguanas can’t climb into the canopy or onto the roof.</p>
+            </article>
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34V16M18 34V12M30 34V18M40 34V14M6 34h36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <h3>Perimeter barriers</h3>
+              <p>Low fencing and flashing along shared edges, fence lines, and open ground.</p>
+            </article>
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30c6-10 10-10 16 0s10 10 16 0" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 34h28" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <h3>Burrow closure</h3>
+              <p>Fill and cover nesting holes along banks, patios, and foundations so they aren’t reused.</p>
+            </article>
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30h36M8 30c2-8 6-12 10-12h12c4 0 8 4 10 12" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 36c8 4 24 4 32 0" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+              <h3>Seawall guards</h3>
+              <p>Caps and overhangs at canal edges where iguanas haul out and dig.</p>
+            </article>
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="20" y="8" width="8" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 38h32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+              <h3>Dock wraps</h3>
+              <p>Covers on pilings that stop the climb from the water onto the dock.</p>
+            </article>
+            <article class="card">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40V22M24 26c-8-2-12-8-12-14 6 2 10 6 12 10 2-4 6-8 12-10 0 6-4 12-12 14z" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg>
+              <h3>Landscape work</h3>
+              <p>Selective trimming that takes away shade, food, and hiding spots without stripping the yard bare.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band on-dark" id="process">
+        <div class="wrap">
+          <div class="band-head">
+            <p class="eyebrow">Process</p>
+            <h2>A visit with a sequence, not a scramble.</h2>
+            <p class="lede">You get a written scope before work starts, then the same crew carries it through.</p>
+          </div>
+          <ol class="steps">
+            <li class="step"><span>01</span><h3>Walk</h3><p>Mark every sign of activity: holes, droppings, tracks, and the paths between water and cover.</p></li>
+            <li class="step"><span>02</span><h3>Clear</h3><p>Remove iguanas that are using the property now, within Florida’s rules.</p></li>
+            <li class="step"><span>03</span><h3>Guard</h3><p>Install the exclusion the survey called for, fitted to seawalls, docks, trees, and fence lines.</p></li>
+            <li class="step"><span>04</span><h3>Recheck</h3><p>Come back after the work and adjust anything they’ve tested.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <div class="about-copy">
+            <p class="eyebrow">The problem</p>
+            <h2>Green iguanas treat a cared-for property like habitat.</h2>
+            <p class="lede">They dig into seawalls and canal banks, leave droppings on docks and in pools, strip ornamental plants, and claw screens, soffits, and roof edges.</p>
+            <p>They’re established along South Florida’s coast, and canals give them a road from one yard to the next. A single afternoon of chasing doesn’t change that. The work that lasts is removal plus the barriers and landscape edits that make the property a poor place to settle.</p>
+            <p>Green iguanas are not native to Florida. The Florida Fish and Wildlife Conservation Commission lists them as an invasive, prohibited species. They are still covered by anti-cruelty law, and our crews follow current <a href="https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/green-iguana/" target="_blank" rel="noopener noreferrer">FWC guidance</a>.</p>
+          </div>
+          <ul class="values">
+            <li><strong>Humane handling</strong><span>Removal stays inside state rules, including anti-cruelty law. We don’t move iguanas down the canal onto someone else’s bank.</span></li>
+            <li><strong>A scope you can read</strong><span>The walkthrough produces a written plan and a price before exclusion hardware goes in.</span></li>
+            <li><strong>Insured job sites</strong><span>Residential yards, HOA waterfront, and commercial grounds. Ask us for proof of coverage with the estimate.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-sand" id="faq">
+        <div class="wrap">
+          <p class="eyebrow">FAQ</p>
+          <h2>Straight answers before the visit.</h2>
+          <div class="faq">
+            <details class="faq-item">
+              <summary>Will they come back?</summary>
+              <p>They try. Exclusion is what makes a visit last. Iguanas follow canals and connected yards, so we close the routes on your property and tell you what still sits outside the line we can treat.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do you work with HOAs and businesses?</summary>
+              <p>Yes. We schedule surveys around shared docks, clubhouses, seawalls, and landscaped entries, and a larger property can be phased.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I handle this myself?</summary>
+              <p>Florida allows property owners to deal with green iguanas on their own land under state rules, including anti-cruelty law. If the burrows, the dock, or the numbers are more than you want to take on, we can do the work.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What does a visit cost?</summary>
+              <p>It depends on the size of the property and what the survey finds. The walkthrough is how we price removal and exclusion. Use the form and we’ll set a time.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Where do you work?</summary>
+              <p>Coastal South Florida: Miami-Dade, Broward, Palm Beach, Martin, Monroe, Collier, and Lee counties.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="area">
+        <div class="wrap area-layout">
+          <div>
+            <p class="eyebrow">Service area</p>
+            <h2>Coastal South Florida.</h2>
+            <p class="lede">Homes, HOAs, and commercial properties along the Atlantic and Gulf coasts where green iguanas are established.</p>
+            <ul class="counties">
+              <li>Miami-Dade</li>
+              <li>Broward</li>
+              <li>Palm Beach</li>
+              <li>Martin</li>
+              <li>Monroe</li>
+              <li>Collier</li>
+              <li>Lee</li>
+            </ul>
+          </div>
+          <div class="cta-card on-dark">
+            <h2>Tell us what you’re seeing.</h2>
+            <p class="lede">Burrows along the seawall, droppings on the dock, stripped hibiscus. Send a note and we’ll set a time to walk the property.</p>
+            <a class="btn btn-lime" href="#estimate">Request a visit</a>
+            <p><a class="mail" href="mailto:hello@iguanabate.pro">hello@iguanabate.pro</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer on-dark">
+      <div class="wrap footer-grid">
+        <div>
+          <strong>Iguanabate</strong>
+          <p>Iguana solutions for South Florida properties.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#protection">Protection</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:hello@iguanabate.pro">hello@iguanabate.pro</a></li>
+            <li><a href="#estimate">Request a visit</a></li>
+            <li><a href="https://iguanabate.pro">iguanabate.pro</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap legal">© 2026 Iguanabate. Green iguanas are an invasive species in Florida.</div>
+    </footer>
+  </div>
+
+  <template id="ig-template">
+    <div class="ig" aria-hidden="true">
+      <div class="ig-parallax">
+        <div class="ig-bob">
+          <svg viewBox="0 0 300 170" aria-hidden="true">
+            <g class="leg leg-hind-far">
+              <path class="limb" d="M132 104c12 14 8 34-8 46-8 4-16 0-12-8 6-10 12-24 12-36 0-2 4-4 8-2z"/>
+            </g>
+            <g class="leg leg-fore-far">
+              <path class="limb" d="M186 108c10 12 8 30-4 42-8 4-14 0-10-8 4-10 8-22 8-32 0-2 3-4 6-2z"/>
+            </g>
+            <path class="tail" d="M124 86c-28-4-58 8-82 28-10 8-16 20-4 24 16-2 22-14 36-22 24-14 40-18 54-16 2-6 0-12-4-14z"/>
+            <path class="band" d="M42 118c8 6 10 10 4 12"/>
+            <path class="band" d="M62 104c8 7 10 10 3 12"/>
+            <path class="band" d="M84 94c7 7 9 9 2 11"/>
+            <path class="band" d="M106 88c6 6 8 8 2 9"/>
+            <g class="spikes">
+              <path d="M78 92l4-12 4 12z"/>
+              <path d="M96 84l5-14 5 14z"/>
+            </g>
+            <g class="leg leg-hind">
+              <path class="limb" d="M148 108c14 16 8 40-12 52-10 4-18-2-14-10 6-12 14-28 16-40 1-3 6-5 10-2z"/>
+              <path class="claws" d="M118 156l-14 8M122 158l-6 14M128 160l2 14"/>
+            </g>
+            <g class="leg leg-fore">
+              <path class="limb" d="M198 112c12 14 8 34-6 46-8 4-16 0-12-8 6-12 10-26 10-36 0-3 4-5 8-2z"/>
+              <path class="claws" d="M176 154l-10 8M180 156l-2 12M186 156l8 10"/>
+            </g>
+            <ellipse class="body" cx="168" cy="98" rx="56" ry="28"/>
+            <ellipse class="shine" cx="150" cy="88" rx="30" ry="12"/>
+            <path class="stripes" d="M136 76c4 18 2 36-4 46M160 72c6 20 4 40-2 50M186 76c4 16 2 34-6 44"/>
+            <ellipse class="belly" cx="170" cy="110" rx="40" ry="13"/>
+            <g class="spikes">
+              <path d="M112 80l9-28 9 28z"/>
+              <path d="M136 76l10-30 10 30z"/>
+              <path d="M162 74l10-32 10 30z"/>
+              <path d="M188 78l8-24 8 24z"/>
+              <path d="M210 82l6-16 6 16z"/>
+            </g>
+            <path class="dewlap" d="M198 112c8 22 18 36 6 40-8-10-12-26-6-40z"/>
+            <path class="skull" d="M196 90c16-18 48-16 70 2 8 8 12 16 4 24-18 12-48 12-66 0-10-6-14-16-8-26z"/>
+            <path class="mouth" d="M228 108c16 6 36 2 48-8"/>
+            <g class="head-spikes">
+              <path d="M206 78l4-12 5 12z"/>
+              <path d="M220 74l4-11 5 11z"/>
+            </g>
+            <circle class="eye-white" cx="236" cy="92" r="6"/>
+            <circle class="pupil" cx="238" cy="92" r="2.7"/>
+            <circle class="nostril" cx="258" cy="102" r="1.5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </template>
+  <script src="js/main.js"></script>
+</body>
+</html>
