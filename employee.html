@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crew jobs | Iguana Frontline</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var host = location.hostname.toLowerCase();
+      if (host === "iguanaabatement.com" || host === "www.iguanaabatement.com" || host === "www.iguanafrontline.com") {
+        location.replace("https://iguanafrontline.com" + location.pathname + location.search + location.hash);
+      }
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="crew">
+  <header class="crew-head">
+    <div class="wrap crew-head-row">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo.png" alt="Iguana Frontline">
+      </a>
+      <div class="crew-head-actions">
+        <a href="index.html">Back to site</a>
+        <button class="btn btn-line-dark btn-sm" id="sign-out" type="button" hidden>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap crew-main">
+    <section class="crew-card" id="login-panel">
+      <p class="eyebrow">Employees</p>
+      <h1>Sign in to see jobs</h1>
+      <p class="lede">Customer orders land here so the crew can see what needs to be done.</p>
+      <form id="login-form">
+        <label class="field"><span>Username</span><input name="username" autocomplete="username" required></label>
+        <label class="field"><span>Password</span><input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="btn btn-forest btn-block" type="submit">Sign in</button>
+        <p class="form-note" id="login-note" role="status"></p>
+      </form>
+    </section>
+
+    <section id="jobs-panel" hidden>
+      <div class="jobs-head">
+        <div>
+          <p class="eyebrow">Job board</p>
+          <h1>What needs to be done</h1>
+          <p class="lede" id="jobs-summary">Loading orders…</p>
+        </div>
+        <div class="job-filters" role="tablist" aria-label="Job status">
+          <button class="filter is-on" type="button" data-filter="todo">Needs work</button>
+          <button class="filter" type="button" data-filter="done">Done</button>
+          <button class="filter" type="button" data-filter="all">All</button>
+        </div>
+      </div>
+      <div class="job-list" id="job-list"></div>
+    </section>
+  </main>
+  <script src="js/employee.js"></script>
+</body>
+</html>

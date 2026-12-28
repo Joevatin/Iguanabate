@@ -176,7 +176,7 @@
     const head = document.querySelector(".site-head");
     const toggle = document.querySelector(".nav-toggle");
     const nav = document.getElementById("nav");
-    const form = document.getElementById("visit-form");
+    const form = document.getElementById("order-form");
 
     function onScroll() {
       head.classList.toggle("is-stuck", window.scrollY > 6);
@@ -196,26 +196,32 @@
       });
     });
 
-    form.addEventListener("submit", function (event) {
+    form.addEventListener("submit", async function (event) {
       event.preventDefault();
       const note = form.querySelector(".form-note");
+      const button = form.querySelector("button[type='submit']");
       if (form.elements.company.value) return;
-      const labels = {
-        name: "Name",
-        email: "Email",
-        phone: "Phone",
-        city: "City",
-        focus: "Focus",
-        details: "Details"
-      };
-      const body = Array.from(new FormData(form).entries())
-        .filter(function (pair) { return pair[0] !== "company" && String(pair[1]).trim(); })
-        .map(function (pair) { return (labels[pair[0]] || pair[0]) + ": " + pair[1]; })
-        .join("\n");
-      window.location.href = "mailto:hello@iguanabate.pro?subject=" +
-        encodeURIComponent("Visit request from iguanabate.pro") +
-        "&body=" + encodeURIComponent(body);
-      note.textContent = "Your email app should open with this request. Send it and we'll reply with a time to walk the property.";
+      const payload = Object.fromEntries(new FormData(form).entries());
+      button.disabled = true;
+      note.textContent = "Sending your order…";
+      try {
+        const response = await fetch("/api/orders", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        if (!response.ok) {
+          note.textContent = data.error || "The order could not be saved. Check the form and try again.";
+          return;
+        }
+        form.reset();
+        note.textContent = "Order " + data.order + " is in. The crew can see it and will follow up with a time.";
+      } catch (error) {
+        note.textContent = "The order could not be sent. The site server needs to be running.";
+      } finally {
+        button.disabled = false;
+      }
     });
   }
 })();
